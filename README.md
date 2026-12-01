@@ -17,7 +17,7 @@
 
 * Distribution : [Alpine Linux](https://alpinelinux.org/)
 * Architecture : amd64, arm64
-* Application : [noVNC Hub](https://github.com/forumi0721/remote-hub)
+* Application : [noVNC Hub](https://github.com/forumi0721/Remote-Hub)
     - Web-based portal to manage and connect to multiple VNC/RDP/SSH servers.
 
 
