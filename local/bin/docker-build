@@ -13,8 +13,9 @@ echo "[$(TZ="GMT-9" date '+%Y-%m-%d %H:%M:%S')] ==> Installing remote-hub"
 mkdir -p /app
 cd /app
 wget --no-check-certificate -q -O - https://github.com/forumi0721/Remote-Hub/archive/refs/heads/master.tar.gz | tar zx
-mv remote-hub-* remote-hub
-cd remote-hub
+ls -la
+mv Remote-Hub-* Remote-Hub
+cd Remote-Hub
 rm -rf .gitignore *.md Dockerfile config docker-compose.yml node_modules test
 npm ci --only=production
 mkdir -p /conf.d/remote-hub
